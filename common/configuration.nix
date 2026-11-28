@@ -19,6 +19,11 @@
     powerOnBoot = true;
   };
 
+  fileSystems."/mnt/hdd" = {
+    device = "/dev/disk/by-label/hdd";
+    fsType = "ext4";
+    options = [ "nofail" ];
+  };
 
   networking.networkmanager.enable = true;
 
@@ -52,6 +57,10 @@
     extraGroups = [ "networkmanager" "wheel" "vboxusers" ];
     packages = with pkgs; [];
   };
+
+  environment.systemPackages = with pkgs; [
+    gparted
+  ];
 
   nixpkgs.config.allowUnfree = true;
 
