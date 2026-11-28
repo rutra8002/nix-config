@@ -19,11 +19,6 @@
     powerOnBoot = true;
   };
 
-  fileSystems."/mnt/hdd" = {
-    device = "/dev/disk/by-label/hdd";
-    fsType = "ext4";
-    options = [ "nofail" ];
-  };
 
   networking.networkmanager.enable = true;
 
