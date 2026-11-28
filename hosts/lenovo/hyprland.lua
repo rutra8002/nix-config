@@ -59,6 +59,11 @@ hl.config({
     },
   },
   input = {
+    tablet = {
+      output = "DP-2",
+      active_area_size = { 152, 65.14 },
+      active_area_position = { 0, 14.93 },
+    },
     kb_layout  = "pl",
     kb_variant = "",
     kb_model   = "",
