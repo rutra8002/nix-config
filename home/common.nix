@@ -56,7 +56,8 @@
     cmake
     gnumake
     gdb
-
+    ncurses
+    ncurses.dev
 
     jetbrains.rust-rover
     rustc
