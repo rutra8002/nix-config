@@ -72,6 +72,7 @@
     fastfetch
     termius
     obsidian
+    brave-origin
     jetbrains.pycharm
     jetbrains.phpstorm
     uv
