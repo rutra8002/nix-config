@@ -59,6 +59,10 @@
 
   nixpkgs.config.allowUnfree = true;
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "clion-2026.2.4.1"
+  ];
+
   programs.git.enable = true;
   programs.fish.enable = true;
 
