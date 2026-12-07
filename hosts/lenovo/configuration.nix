@@ -8,6 +8,8 @@
 
   networking.hostName = "lenovo";
 
+  zramSwap.enable = true;
+
   boot.supportedFilesystems = [ "ntfs" ];
   services.gvfs.enable = true;
   services.udisks2.enable = true;
