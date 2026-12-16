@@ -10,6 +10,13 @@
 
   zramSwap.enable = true;
 
+  # 1 TB HDD (ext4, label "hdd") mounted at boot, same path udisks2 used.
+  fileSystems."/run/media/ruter/hdd" = {
+    device = "/dev/disk/by-uuid/1707ad6e-98bd-4f34-86d7-bbc4f09c614b";
+    fsType = "ext4";
+    options = [ "nofail" "x-systemd.device-timeout=10s" ];
+  };
+
   boot.supportedFilesystems = [ "ntfs" ];
   services.gvfs.enable = true;
   services.udisks2.enable = true;

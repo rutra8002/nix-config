@@ -80,6 +80,7 @@
 
   programs.steam = {
     enable = true;
+    extraPackages = [ pkgs.mangohud ];
   };
 
   services.playerctld.enable = true;
