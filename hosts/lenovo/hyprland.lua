@@ -37,6 +37,15 @@ hl.env("GBM_BACKEND", "nvidia-drm")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
 hl.env("WLR_NO_HARDWARE_CURSORS", "1")
 
+-- gaming / nvidia wayland fixes --
+-- explicit sync reduces flicker on fullscreen transitions
+hl.env("WLR_DRM_NO_LEASE_STAGING", "1")
+-- force games onto native wayland where possible
+hl.env("SDL_VIDEODRIVER", "wayland")
+-- nvidia explicit sync for smoother fullscreen / less flicker
+hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
+hl.env("NVD_BACKEND", "direct")
+
 hl.config({
   general = {
     gaps_in  = 5,
