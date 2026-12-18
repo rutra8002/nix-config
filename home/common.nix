@@ -60,6 +60,7 @@
     ncurses.dev
 
     jetbrains.rust-rover
+    jetbrains.rider
     rustc
     cargo
     rust-analyzer
