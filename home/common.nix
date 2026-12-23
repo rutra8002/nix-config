@@ -89,6 +89,8 @@
     })
     bitwarden-desktop
     mangohud
+
+    python3
   ];
 
   xdg.mimeApps = {

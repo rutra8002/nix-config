@@ -6,6 +6,7 @@
   home.file.".config/hypr/hyprland.lua".source = ../hosts/lenovo/hyprland.lua;
 
   home.packages = with pkgs; [
+    hydralauncher
     prismlauncher
     inputs.self.packages.${pkgs.system}.gowin-eda-education
   ];
