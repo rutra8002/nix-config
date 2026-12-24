@@ -61,4 +61,12 @@
   systemd.user.settings.Manager = {
     DefaultLimitNOFILE = 524288;
   };
+
+  # services.sunshine = {
+  #   enable = true;
+  #   autoStart = true;
+  #   capSysAdmin = true;   # needed for Wayland/KMS capture
+  #   openFirewall = true;
+  #   package = pkgs.sunshine.override { cudaSupport = true; };
+  # };
 }
