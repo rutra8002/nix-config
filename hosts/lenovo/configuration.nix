@@ -62,6 +62,8 @@
     DefaultLimitNOFILE = 524288;
   };
 
+  users.users.ruter.extraGroups = [ "dialout" ];
+
   # services.sunshine = {
   #   enable = true;
   #   autoStart = true;

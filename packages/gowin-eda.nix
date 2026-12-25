@@ -140,7 +140,7 @@ stdenv.mkDerivation {
     SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6014", TAG+="uaccess"
     SUBSYSTEM=="usb", ATTR{idVendor}=="0403", ATTR{idProduct}=="6010", TAG+="uaccess"
     ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_interface", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6014", DRIVER=="ftdi_sio", RUN+="$out/lib/udev/gowin-unbind-ftdi %k"
-    ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_interface", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", DRIVER=="ftdi_sio", RUN+="$out/lib/udev/gowin-unbind-ftdi %k"
+    ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_interface", ATTR{bInterfaceNumber}=="00", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6010", DRIVER=="ftdi_sio", RUN+="$out/lib/udev/gowin-unbind-ftdi %k"
     EOF
 
     # Use NixOS's graphics and system libraries instead of Gowin's old copies.
