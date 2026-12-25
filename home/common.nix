@@ -91,6 +91,7 @@
     mangohud
 
     python3
+    htop
   ];
 
   xdg.mimeApps = {
