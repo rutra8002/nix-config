@@ -92,6 +92,7 @@
 
     python3
     htop
+    gimp
   ];
 
   xdg.mimeApps = {
