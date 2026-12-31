@@ -55,13 +55,13 @@ hl.config({
     rounding       = 20,
     rounding_power = 2,
     shadow = {
-      enabled      = true,
+      enabled      = false,
       range        = 4,
       render_power = 3,
       color        = 0xee1a1a1a,
     },
     blur = {
-      enabled  = true,
+      enabled  = false,
       size     = 3,
       passes   = 2,
       vibrancy = 0.1696,
@@ -144,6 +144,6 @@ hl.layer_rule({
   },
   no_anim      = true,
   ignore_alpha = 0.5,
-  blur         = true,
-  blur_popups  = true,
+  blur         = false,
+  blur_popups  = false,
 })
