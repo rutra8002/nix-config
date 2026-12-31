@@ -55,6 +55,14 @@
 
   environment.systemPackages = with pkgs; [
     gparted
+
+    (prismlauncher.override {
+      additionalLibs = [
+        pkgs.libx11
+        pkgs.libxt
+        pkgs.libxtst
+      ];
+    })
   ];
 
   nixpkgs.config.allowUnfree = true;

@@ -7,7 +7,7 @@
 
   home.packages = with pkgs; [
     hydralauncher
-    prismlauncher
+    # prismlauncher
     inputs.self.packages.${pkgs.system}.gowin-eda-education
   ];
 
